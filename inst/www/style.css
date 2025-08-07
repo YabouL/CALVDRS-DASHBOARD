@@ -1,0 +1,180 @@
+/* define brand colors */
+:root {
+  --cdph-dark-blue: #002595;
+  --cdph-dark-purple: #902A92;
+  --cdph-teal: #007888;
+  --cdph-orange: #AE5018;
+  --cdph-pink: #DF76B8;
+  --cdph-brown: #B56F2C;
+  --cdph-light-blue: #0077CF;
+}
+
+.navbar {
+	background-color: var(--cdph-dark-blue);
+}
+
+.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover {
+	background-color: var(--cdph-light-blue);
+	color: white !important;
+}
+
+.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover {
+	color: white !important;
+	background-color: var(--cdph-light-blue);
+}
+
+.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover {
+	background-color: var(--cdph-light-blue);
+}
+
+.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover {
+	border-color: var(--cdph-light-blue);
+}
+
+.heading-level1 {
+	/* chart_title  */
+	color: var(--cdph-dark-blue);
+	font-size: 18px;
+	font-weight: 500;
+}
+
+.navbar-logo img {
+	position: absolute;
+	right: 0px;
+}
+
+.navbar-author {
+	line-break: auto;
+	margin-left: 0px;
+}
+
+body {
+	background-color: #edeae5;
+}
+
+pre,
+pre:not([class]) {
+	background-color: #edeae5;
+}
+
+img.home-img {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+  display: block;
+}
+
+.navbar-default .navbar-nav>li>a, .navbar-brand {
+  color: white !important;
+}
+
+/*.flexfill-item-inner:first-child {
+  text-align:center;
+}*/
+
+
+.h3 {
+  font-family: Calibri;
+  font-size: 12px;
+}
+
+.girafe_container_std text {
+  font-family: Calibri;
+  font-weight: lighter;
+  /*font-size: 12px !important;*/
+}
+
+a:not(.nav-link, .btn, .dropdown-item) {
+  color: var(--cdph-dark-blue) !important;
+}
+
+.calvdrs_btn {
+  background-color: var(--cdph-dark-blue) !important;
+  color: white !important;
+}
+
+.calvdrs_btn:focus {
+  background-color: var(--cdph-light-blue) !important;
+  color: white !important;
+}
+
+.calvdrs_btn:active {
+  background-color: var(--cdph-light-blue) !important;
+  color: White !important;
+}
+
+.about-text  {
+  margin: auto;
+  padding: 1px 15px 15px 15px;
+
+}
+
+.about-text > h4,h3,h2, h1 {
+  color: var(--cdph-dark-blue);
+}
+
+a {
+  text-decoration: underline;
+}
+
+.nav-pills>li.active>a, .nav-pills>li.active>a:hover, .nav-pills>li.active>a:focus {
+  background-color: var(--cdph-light-blue) !important;
+  color: white !important;
+}
+
+.nav-tabs-custom>.nav-tabs>li>a, .nav-tabs-custom>.nav-tabs>li>a:active {
+  color: black !important;
+}
+
+svg, svg *:not([title]) {
+  pointer-events: none !important;
+}
+
+.firearms_warning {
+  text-align: center;
+}
+
+.firearms_warning h3 {
+  color: black;
+}
+
+.firearm_infobox {
+  height: 100%;
+}
+
+#section-firearm-information .girafe_container_std, #section-suspect .girafe_container_std {
+  height: 375px;
+}
+
+body {
+  font-size: 12pt !important;
+  font-family: "Source Sans Pro", Calibri, Candara, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.42857143;
+    color: #333333;
+    padding-top: 0 !important;
+
+}
+
+.flexfill-container {
+  margin-bottom: 5px;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: "Source Sans Pro", Calibri, Candara, Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.1;
+}
+
+div.total-box {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.value-box {
+  flex: 480 480 0px; background-color: var(--cdph-dark-blue);
+}
+
+.totals-text {
+font-size: 100%;color: #F9F6EE;font-weight: bold;
+}

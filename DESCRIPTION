@@ -1,0 +1,15 @@
+Package: cdphcalvdrs
+Title: CalVDRS Dashboard
+Version: 0.0.1
+Authors@R: 
+    person("Carl", "Ganz", , "cganz@cdph.ca.gov", role = c("aut", "cre"))
+Description: Dashboard providing info about suicides and homicides in California
+License: file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    magrittr, shiny, shinyWidgets, flexdashboard, ggiraph, DT, dplyr, purrr, tidyr, stringr, ggplot2, ggpattern, gt, readr, systemfonts
+Suggests: 
+    testthat (>= 3.0.0), urbnmapr, data.table, readxl, devtools
+Config/testthat/edition: 3

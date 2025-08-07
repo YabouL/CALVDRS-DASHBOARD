@@ -1,0 +1,30 @@
+X Fix missing Calibri font issue that is preventing charts from rendering
+X Add resources so I can import images and other files from package files
+X Copy server functionality into modules
+X Fix data inputs into modules
+X Move outer navbar to top of page instead of side
+X Get all plots and tables working again
+X Get js/css imports working
+X Fix download module
+X Disable sorting in tables in download tabs
+X Fix git
+X Make white boxes bigger
+X Add new logo
+X Fix text highlighting in About
+X Update content in About page
+X Make county and year constants dynamic based on data
+X Fix County data
+X Cutoff map graph on home page
+X Add asterisk warning at bottom
+X Fix totals value boxes
+X Reimpliment reset
+X Address 2022 data issues
+* Firearms tabs
+* Fix graphs
+* Get my account to deploy to connect
+
+
+Future data
+X Move data prep code to package
+X Reorganize data prep
+* Document steps for adding new data
